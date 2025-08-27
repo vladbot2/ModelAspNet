@@ -1,0 +1,24 @@
+﻿@model ModelAspNet.Models.Car
+
+<h1>Car Details</h1>
+
+<table class="table">
+    <tr>
+        <th>Model</th>
+        <td>@Model.Model</td>
+    </tr>
+    <tr>
+        <th>Color</th>
+        <td>@Model.Color</td>
+    </tr>
+    <tr>
+        <th>Year</th>
+        <td>@Model.Year</td>
+    </tr>
+    <tr>
+        <th>Body Type</th>
+        <td>@Model.BodyType</td>
+    </tr>
+</table>
+
+<a asp-action="Index" class="btn btn-primary">Back to List</a>
